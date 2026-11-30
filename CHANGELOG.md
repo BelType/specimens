@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **`estimate`**, a printer's estimate for printing a book on A4, in English, from an invented firm to an invented client: two tables in prosemirror-spreads' markup, where `th` `scope` and `abbr` name the columns and rows and every amount, subtotal, tax, total and cost of a copy is a `data-formula` attribute over the value it shows (`=Qty[Paper]*Price[Paper]`, `=ROUND(SUM(Amount)*1.04, 2)`, `=MIN(Unit)`). English, since spreads reads and writes numbers with a decimal point. Its fonts and reset are copied from `paper`.
+- **`bolletta`'s readings table names its rows by date.** `letture.csv-metadata.json` now declares `data` as the table's CSVW `primaryKey`.
+
 ## 0.1.1 — 2026-11-07
 
 - **A clean slate in every specimen.** Each links the same `reset.css` first: margins, paddings, heading sizes and weights, table and cell defaults, sub and sup, links, background printing and the sixteen margin boxes' alignment are stated rather than left to the engine, from a tag-by-tag comparison of WeasyPrint 69's and Chromium's defaults. A cell's width now includes its padding. Each specimen writes its root as `html:root`, because Cicero's `:root { line-height: 1.65 }` was beating a bare `html` rule and setting every specimen but `bolletta` at the wrong leading. Under BelType `trattato` goes from 220 pages to 189 and `paper` from 4 to 3.
