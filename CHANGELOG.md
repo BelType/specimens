@@ -1,9 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.1.2 — 2026-12-01
 
 - **`estimate`**, a printer's estimate for printing a book on A4, in English, from an invented firm to an invented client: two tables in prosemirror-spreads' markup, where `th` `scope` and `abbr` name the columns and rows and every amount, subtotal, tax, total and cost of a copy is a `data-formula` attribute over the value it shows (`=Qty[Paper]*Price[Paper]`, `=ROUND(SUM(Amount)*1.04, 2)`, `=MIN(Unit)`). English, since spreads reads and writes numbers with a decimal point. Its fonts and reset are copied from `paper`.
 - **`bolletta`'s readings table names its rows by date.** `letture.csv-metadata.json` now declares `data` as the table's CSVW `primaryKey`.
+- **The common pin moves to 0.1.3**, so a package that depends on both specimens and common 0.1.3 installs one copy of common.
 
 ## 0.1.1 — 2026-11-07
 
